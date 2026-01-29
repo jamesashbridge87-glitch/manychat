@@ -1,0 +1,8 @@
+title: AI Knowledge Base
+description: Structured knowledge base for AI consumption
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+theme: null
+plugins: []
