@@ -5,4 +5,4 @@ title: AI Knowledge Base
 
 # AI Knowledge Base
 
-Content pending.
+- [Your Aussie Uncle - Course Knowledge Base](YourAussieUncle-Course-Knowledge-Base.html)
