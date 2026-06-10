@@ -1,0 +1,9 @@
+sequence_name,step_order,step_name,sent,delivered,opened,clicked,unsubscribed
+Welcome Sequence,1,Welcome + free guide,1000,985,640,210,4
+Welcome Sequence,2,Day 2 - The S.A.F.E. roadmap,860,851,402,118,9
+Welcome Sequence,3,Day 3 - Student story,690,684,250,64,12
+Welcome Sequence,4,Day 4 - Course pitch,540,536,190,95,7
+Welcome Sequence,5,Day 5 - Last chance / urgency,300,297,84,41,15
+Abandoned Checkout,1,You left something behind,420,415,300,150,2
+Abandoned Checkout,2,Reminder + testimonial,360,357,160,70,5
+Abandoned Checkout,3,Discount code,210,208,70,55,8
